@@ -31,5 +31,11 @@ int main()
             return res;
         } 
      }
+       
+}
+
+OUTPUT:
+Enter a number: 5
+Square of 5 = 25
+Factorial of 5 = 120
         
-        urn res; } } OUTPUT: Enter a number: 5 
